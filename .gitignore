@@ -1,0 +1,17 @@
+# Logs
+*.log
+rename_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# PowerShell
+*.ps1xml
